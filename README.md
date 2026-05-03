@@ -20,18 +20,12 @@ loan-approval/
 │           ├── Dashboard.js
 │           ├── SinglePrediction.js
 │           └── BulkUpload.js
-└── start.sh                # One-command startup
 ```
 
 ## 🚀 Quick Start
 
-### Option 1 — One Command (Mac/Linux)
-```bash
-chmod +x start.sh
-./start.sh
-```
 
-### Option 2 — Manual
+### Option 1
 
 **Backend (Terminal 1):**
 ```bash
